@@ -67,10 +67,10 @@
 
 | Project | Stars | PRs |
 |---------|:-----:|-----|
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) · The agent that grows with you | ⭐ 269K | [#2098](https://github.com/NousResearch/hermes-agent/pull/2098) |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) · The agent that grows with you | ⭐ 272K | [#2098](https://github.com/NousResearch/hermes-agent/pull/2098) |
 | [**transformers**](https://github.com/huggingface/transformers) · 🤗 Transformers: the model-definition framework for state-of- | ⭐ 170K | [#44782](https://github.com/huggingface/transformers/pull/44782) |
 | [**dify**](https://github.com/langgenius/dify) · Build Agentic workflows, RAG pipelines, with rich AI model a | ⭐ 163K | [#33702](https://github.com/langgenius/dify/pull/33702) |
-| [**DeepTutor**](https://github.com/HKUDS/DeepTutor) · DeepTutor: Lifelong Personalized Tutoring. https://deeptutor | ⭐ 66K | [#340](https://github.com/HKUDS/DeepTutor/pull/340) |
+| [**DeepTutor**](https://github.com/HKUDS/DeepTutor) · DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: | ⭐ 67K | [#340](https://github.com/HKUDS/DeepTutor/pull/340) |
 | [**QwenPaw**](https://github.com/agentscope-ai/QwenPaw) · Your Personal AI Assistant; easy to install, deploy on your  | ⭐ 39K | [#1629](https://github.com/agentscope-ai/QwenPaw/pull/1629) |
 | [**fish-speech**](https://github.com/fishaudio/fish-speech) · SOTA Open Source TTS | ⭐ 34K | [#1257](https://github.com/fishaudio/fish-speech/pull/1257) |
 | [**pytorch_geometric**](https://github.com/pyg-team/pytorch_geometric) · Graph Neural Network Library for PyTorch | ⭐ 24K | [#10645](https://github.com/pyg-team/pytorch_geometric/pull/10645) |
@@ -86,7 +86,7 @@
 | [**ghostfolio**](https://github.com/ghostfolio/ghostfolio) · Open Source Wealth Management Software. Angular + NestJS + P | ⭐ 10K | [#6598](https://github.com/ghostfolio/ghostfolio/pull/6598) |
 | [**local-deep-research**](https://github.com/LearningCircuit/local-deep-research) ·  ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all | ⭐ 10K | [#3359](https://github.com/LearningCircuit/local-deep-research/pull/3359) |
 | [**inference**](https://github.com/xorbitsai/inference) · Open-source inference platform for language, vision, embeddi | ⭐ 10K | [#4757](https://github.com/xorbitsai/inference/pull/4757) |
-| [**angr**](https://github.com/angr/angr) · A powerful and user-friendly binary analysis platform! | ⭐ 9K | [#6265](https://github.com/angr/angr/pull/6265) |
+| [**angr**](https://github.com/angr/angr) · A powerful and user-friendly binary analysis platform! | ⭐ 10K | [#6265](https://github.com/angr/angr/pull/6265) |
 | [**yn**](https://github.com/purocean/yn) · A highly extensible Markdown editor featuring version contro | ⭐ 7K | [#469](https://github.com/purocean/yn/pull/469) |
 | [**mission-control**](https://github.com/builderz-labs/mission-control) · Self-hosted control plane for AI agents: dispatch tasks, rev | ⭐ 7K | [#595](https://github.com/builderz-labs/mission-control/pull/595) |
 | [**dograh**](https://github.com/dograh-hq/dograh) · Open source voice AI platform. Self-hosted alternative to Va | ⭐ 6K | [#241](https://github.com/dograh-hq/dograh/pull/241) |
@@ -106,14 +106,14 @@
 | [**torchmetrics**](https://github.com/Lightning-AI/torchmetrics) · Machine learning metrics for distributed, scalable PyTorch a | ⭐ 2K | [#3354](https://github.com/Lightning-AI/torchmetrics/pull/3354) |
 | [**sagemaker-python-sdk**](https://github.com/aws/sagemaker-python-sdk) · A library for training and deploying machine learning models | ⭐ 2K | [#5704](https://github.com/aws/sagemaker-python-sdk/pull/5704) |
 | [**powercontext**](https://github.com/oceanbase/powercontext) · A powerful context manager for AI agents and harnesses, Savi | ⭐ 2K | [#902](https://github.com/oceanbase/powercontext/pull/902) |
+| [**mcp**](https://github.com/MicrosoftDocs/mcp) · Official Microsoft Learn MCP Server and CLI tool – powering  | ⭐ 2K | [#144](https://github.com/MicrosoftDocs/mcp/pull/144) |
 | [**claude-code-tools**](https://github.com/pchalasani/claude-code-tools) · Practical productivity tools for Claude Code, Codex-CLI, and | ⭐ 2K | [#69](https://github.com/pchalasani/claude-code-tools/pull/69) |
 | [**core**](https://github.com/RedPlanetHQ/core) · Your Personal AI OS | ⭐ 2K | [#762](https://github.com/RedPlanetHQ/core/pull/762) |
-| [**mcp**](https://github.com/MicrosoftDocs/mcp) · Official Microsoft Learn MCP Server and CLI tool – powering  | ⭐ 2K | [#144](https://github.com/MicrosoftDocs/mcp/pull/144) |
 | [**MiniOneRec**](https://github.com/AkaliKong/MiniOneRec) · Minimal reproduction of OneRec | ⭐ 2K | [#69](https://github.com/AkaliKong/MiniOneRec/pull/69) |
 | [**mcp-searxng**](https://github.com/ihor-sokoliuk/mcp-searxng) · Private web search for AI assistants via SearXNG — supports  | ⭐ 1K | [#63](https://github.com/ihor-sokoliuk/mcp-searxng/pull/63) |
 | [**neuromancer**](https://github.com/pnnl/neuromancer) · Pytorch-based framework for solving parametric constrained o | ⭐ 1K | [#281](https://github.com/pnnl/neuromancer/pull/281) |
 | [**Awesome-AI-Memory**](https://github.com/IAAR-Shanghai/Awesome-AI-Memory) · Awesome AI Memory | LLM Memory | A curated knowledge base on | ⭐ 1K | [#38](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/pull/38) |
-| [**ai-setup**](https://github.com/caliber-ai-org/ai-setup) · Continuously sync your AI setups with one command. Codebase  | ⭐ 1K | [#43](https://github.com/caliber-ai-org/ai-setup/pull/43) · [#44](https://github.com/caliber-ai-org/ai-setup/pull/44) · [#48](https://github.com/caliber-ai-org/ai-setup/pull/48) |
+| [**ai-setup**](https://github.com/caliber-labs/ai-setup) · Continuously sync your AI setups with one command. Codebase  | ⭐ 1K | [#43](https://github.com/caliber-labs/ai-setup/pull/43) · [#44](https://github.com/caliber-labs/ai-setup/pull/44) · [#48](https://github.com/caliber-labs/ai-setup/pull/48) |
 | [**mlforecast**](https://github.com/Nixtla/mlforecast) · Scalable machine 🤖 learning for time series forecasting. | ⭐ 1K | [#624](https://github.com/Nixtla/mlforecast/pull/624) |
 | [**chat-js**](https://github.com/FranciscoMoretti/chat-js) · The building blocks for your AI app | ⭐ 1K | [#183](https://github.com/FranciscoMoretti/chat-js/pull/183) |
 | [**Automodel**](https://github.com/NVIDIA-NeMo/Automodel) · 🚀 Pytorch Distributed native training library for LLMs/VLMs  | ⭐ 1K | [#1654](https://github.com/NVIDIA-NeMo/Automodel/pull/1654) |
