@@ -67,10 +67,10 @@
 
 | Project | Stars | PRs |
 |---------|:-----:|-----|
-| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) · The agent that grows with you | ⭐ 272K | [#2098](https://github.com/NousResearch/hermes-agent/pull/2098) |
+| [**hermes-agent**](https://github.com/NousResearch/hermes-agent) · The agent that grows with you | ⭐ 275K | [#2098](https://github.com/NousResearch/hermes-agent/pull/2098) |
 | [**transformers**](https://github.com/huggingface/transformers) · 🤗 Transformers: the model-definition framework for state-of- | ⭐ 170K | [#44782](https://github.com/huggingface/transformers/pull/44782) |
 | [**dify**](https://github.com/langgenius/dify) · Build Agentic workflows, RAG pipelines, with rich AI model a | ⭐ 163K | [#33702](https://github.com/langgenius/dify/pull/33702) |
-| [**DeepTutor**](https://github.com/HKUDS/DeepTutor) · DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: | ⭐ 67K | [#340](https://github.com/HKUDS/DeepTutor/pull/340) |
+| [**DeepTutor**](https://github.com/HKUDS/DeepTutor) · DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: | ⭐ 69K | [#340](https://github.com/HKUDS/DeepTutor/pull/340) |
 | [**QwenPaw**](https://github.com/agentscope-ai/QwenPaw) · Your Personal AI Assistant; easy to install, deploy on your  | ⭐ 39K | [#1629](https://github.com/agentscope-ai/QwenPaw/pull/1629) |
 | [**fish-speech**](https://github.com/fishaudio/fish-speech) · SOTA Open Source TTS | ⭐ 34K | [#1257](https://github.com/fishaudio/fish-speech/pull/1257) |
 | [**pytorch_geometric**](https://github.com/pyg-team/pytorch_geometric) · Graph Neural Network Library for PyTorch | ⭐ 24K | [#10645](https://github.com/pyg-team/pytorch_geometric/pull/10645) |
@@ -78,8 +78,8 @@
 | [**ms-swift**](https://github.com/modelscope/ms-swift) · Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qw | ⭐ 16K | [#9014](https://github.com/modelscope/ms-swift/pull/9014) |
 | [**prowler**](https://github.com/prowler-cloud/prowler) · Prowler is the world’s most widely used open-source cloud se | ⭐ 15K | [#10355](https://github.com/prowler-cloud/prowler/pull/10355) |
 | [**tvm**](https://github.com/apache/tvm) · Open Machine Learning Compiler Framework | ⭐ 14K | [#19407](https://github.com/apache/tvm/pull/19407) |
+| [**openchamber**](https://github.com/openchamber/openchamber) · Open-source workspace for AI coding agents. Work with one ag | ⭐ 14K | [#799](https://github.com/openchamber/openchamber/pull/799) |
 | [**ida-pro-mcp**](https://github.com/mrexodia/ida-pro-mcp) · AI-powered reverse engineering assistant that bridges IDA Pr | ⭐ 14K | [#326](https://github.com/mrexodia/ida-pro-mcp/pull/326) |
-| [**openchamber**](https://github.com/openchamber/openchamber) · Agentic Development Environment based on OpenCode AI agent | ⭐ 14K | [#799](https://github.com/openchamber/openchamber/pull/799) |
 | [**Windows-MCP**](https://github.com/CursorTouch/Windows-MCP) · MCP Server for Computer Use in Windows | ⭐ 13K | [#166](https://github.com/CursorTouch/Windows-MCP/pull/166) |
 | [**fiftyone**](https://github.com/voxel51/fiftyone) · Refine high-quality datasets and visual AI models | ⭐ 11K | [#7309](https://github.com/voxel51/fiftyone/pull/7309) |
 | [**ART**](https://github.com/OpenPipe/ART) · Agent Reinforcement Trainer: train multi-step agents for rea | ⭐ 11K | [#644](https://github.com/OpenPipe/ART/pull/644) |
@@ -102,10 +102,10 @@
 | [**badssl.com**](https://github.com/chromium/badssl.com) · :lock: Memorable site for testing clients against bad SSL co | ⭐ 3K | [#552](https://github.com/chromium/badssl.com/pull/552) |
 | [**TensorRT**](https://github.com/pytorch/TensorRT) · PyTorch/TorchScript/FX compiler for NVIDIA GPUs using Tensor | ⭐ 3K | [#4155](https://github.com/pytorch/TensorRT/pull/4155) |
 | [**mflux**](https://github.com/mflux-community/mflux) · Apple MLX native implementations of state-of-the-art generat | ⭐ 3K | [#406](https://github.com/mflux-community/mflux/pull/406) |
+| [**powercontext**](https://github.com/oceanbase/powercontext) · A powerful context manager for AI agents and harnesses, Savi | ⭐ 3K | [#902](https://github.com/oceanbase/powercontext/pull/902) |
 | [**learnhouse**](https://github.com/learnhouse/learnhouse) · The Next-gen Open Source learning platform for everyone ✨ | ⭐ 3K | [#705](https://github.com/learnhouse/learnhouse/pull/705) · [#726](https://github.com/learnhouse/learnhouse/pull/726) |
 | [**torchmetrics**](https://github.com/Lightning-AI/torchmetrics) · Machine learning metrics for distributed, scalable PyTorch a | ⭐ 2K | [#3354](https://github.com/Lightning-AI/torchmetrics/pull/3354) |
 | [**sagemaker-python-sdk**](https://github.com/aws/sagemaker-python-sdk) · A library for training and deploying machine learning models | ⭐ 2K | [#5704](https://github.com/aws/sagemaker-python-sdk/pull/5704) |
-| [**powercontext**](https://github.com/oceanbase/powercontext) · A powerful context manager for AI agents and harnesses, Savi | ⭐ 2K | [#902](https://github.com/oceanbase/powercontext/pull/902) |
 | [**mcp**](https://github.com/MicrosoftDocs/mcp) · Official Microsoft Learn MCP Server and CLI tool – powering  | ⭐ 2K | [#144](https://github.com/MicrosoftDocs/mcp/pull/144) |
 | [**claude-code-tools**](https://github.com/pchalasani/claude-code-tools) · Practical productivity tools for Claude Code, Codex-CLI, and | ⭐ 2K | [#69](https://github.com/pchalasani/claude-code-tools/pull/69) |
 | [**core**](https://github.com/RedPlanetHQ/core) · Your Personal AI OS | ⭐ 2K | [#762](https://github.com/RedPlanetHQ/core/pull/762) |
